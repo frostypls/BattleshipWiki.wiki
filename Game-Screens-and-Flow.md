@@ -4,9 +4,13 @@ Game Screens and Flow
 
 The background of the title screen is the battleship. The options are "Start Game" to start a new game, or "Code", which offers you the option to enter a 4-digit code to go to a specific level.
 
+##Game Setup Screen
 
+The game setup screen is reached after starting a new game or successfully entering a code. This page allows you to setup your ships on the game grid.
 
-2. Game Setup Screen
-3. Game Screen
-    + Player Turn
-    + AI Turn
+##Game Screen
+###Player Turn
+This screen is reached after accepting the layout made in the game setup screen. You will immediately be dropped into your turn, which involves moving a crosshairs around the game grid to select where to fire. After 
+
+###AI Turn
+This screen is
