@@ -12,3 +12,4 @@ Battleship is an NES and Sega Game Gear video game based on the board game of th
 ***
 
 [Battleship 1993 Video](https://www.youtube.com/watch?v=hVYLwuonRCI)
+[Play Battleship Online](http://www.nintendoemulator.com/nes/2900)
