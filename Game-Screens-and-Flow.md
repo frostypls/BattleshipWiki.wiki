@@ -4,6 +4,8 @@ Game Screens and Flow
 
 The background of the title screen is the battleship. The options are "Start Game" to start a new game, or "Code", which offers you the option to enter a 4-digit code to go to a specific level.
 
+![](https://raw.githubusercontent.com/frostypls/BattleshipWiki/master/titlepage.png)
+
 ##Game Setup Screen
 
 The game setup screen is reached after starting a new game or successfully entering a code. This page allows you to setup your ships on the game grid.
