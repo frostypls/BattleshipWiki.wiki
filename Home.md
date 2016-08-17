@@ -3,9 +3,9 @@ Battleship is an NES and Sega Game Gear video game based on the board game of th
 ***
 
 ## Contents
-* [Overview of the Gameplay]()
+* [Overview of Gameplay](https://github.com/frostypls/BattleshipWiki/wiki/Overview-of-Gameplay)
 * [Game Screens and Flow](https://github.com/frostypls/BattleshipWiki/wiki/Game-Screens-and-Flow)
-* [User Interface]()
+* [User Interface](https://github.com/frostypls/BattleshipWiki/wiki/User-Interface)
 * [Gameplay]()
 * [Assests]()
 
