@@ -1,4 +1,4 @@
-##Short Description of story
+##Short Description of Story
 Battleship doesn't have an obvious storyline however since the game was originally conceptualized in 1930, it can be assumed that the game is set while World War I was taking place. There are scenarios in the game where the player must take over a mostly finished game and overcome the enemy from a bleak position.
 
 
@@ -11,4 +11,4 @@ The Visual Style of the game is extremely basic, the game includes pixelated gra
 
 
 ##Audio Style
-The Audio in the game is highly intense and upbeat, when a player is hit or hits an enemy ship, an explosion sound effect is played, the quality of the Audio is fairly low
+The Audio in the game is highly intense and upbeat. When a player is hit or hits an enemy ship, an explosion sound effect is played, the quality of the Audio is fairly low.
