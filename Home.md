@@ -1,5 +1,5 @@
 # Battleship (1993 Video Game)
-
+Battleship is an NES and Sega Game Gear video game based on the board game of the same name.
 ***
 
 ## Contents
